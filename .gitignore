@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage/
+htmlcov/
+build/
+dist/
+wheels/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+/aisummarizer/
+
+# Node.js
+node_modules/
+
+# Frontend build and cache
+/frontend/dist/
+/frontend/.vite/
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+
+# Local Chroma database
+/backend/chroma_db/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS-generated files
+.DS_Store
+Thumbs.db
